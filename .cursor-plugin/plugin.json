@@ -1,0 +1,38 @@
+{
+  "name": "eikino-mcp",
+  "version": "1.0.1",
+  "description": "Geolocate photos or video frames and check media for AI generation signs via API key.",
+  "author": {
+    "name": "Eikino",
+    "url": "https://eikino.com"
+  },
+  "homepage": "https://eikino.com/docs/mcp",
+  "repository": "https://github.com/EikinoMCP/eikino-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "geolocation",
+    "osint",
+    "ai-detection",
+    "c2pa",
+    "video-forensics",
+    "skills",
+    "claude-code",
+    "cursor"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "mcpServers": "./.mcp.json",
+  "category": "media",
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "geolocation",
+    "ai-detection",
+    "video-forensics",
+    "skills"
+  ],
+  "logo": "https://raw.githubusercontent.com/EikinoMCP/eikino-mcp/main/logo.png"
+}

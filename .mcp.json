@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "eikino": {
+      "type": "http",
+      "url": "https://eikino.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EIKINO_API_KEY}"
+      }
+    }
+  }
+}

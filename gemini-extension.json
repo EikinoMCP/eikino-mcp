@@ -1,0 +1,14 @@
+{
+  "name": "eikino-mcp",
+  "version": "1.0.1",
+  "description": "Geolocate photos or video frames and check media for AI generation signs via API key.",
+  "mcpServers": {
+    "eikino": {
+      "type": "http",
+      "url": "https://eikino.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EIKINO_API_KEY}"
+      }
+    }
+  }
+}
